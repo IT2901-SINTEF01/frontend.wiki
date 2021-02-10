@@ -3,3 +3,5 @@
 Hi and welcome to our wiki!
 
 Our goal with writing this is to discuss our decisions throughout this project, and explain our choices for architecture and project structure. We are also going to explain our code practices, and how ✨**you**✨ should continue development of our project.
+
+You can navigate the wiki from the sidebar.
