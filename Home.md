@@ -6,4 +6,4 @@ Our goal with writing this is to discuss our decisions throughout this project, 
 
 You can navigate the wiki from the sidebar.
 
-[How to write a wiki](https://github.com/IT2901-SINTEF01/backend/wiki/How-to-write-a-wiki).
+[How to write a wiki](https://github.com/IT2901-SINTEF01/frontend/wiki/How-to-write-a-wiki).
