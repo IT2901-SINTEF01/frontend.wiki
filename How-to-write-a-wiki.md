@@ -25,4 +25,4 @@ If you're adding a link: \[Name of source\]\(Link to source\)
 ```Write code between these ticks if you're adding coding examples```
 ``` 
 
-_Borrowed from the kind people over at the [backend department](https://github.com/IT2901-SINTEF01/backend)_
+_Borrowed from the kind people over at the [backend department](https://github.com/IT2901-SINTEF01/backend)._
