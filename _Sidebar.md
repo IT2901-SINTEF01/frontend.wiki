@@ -4,4 +4,4 @@
 
 
 
-[How to write a wiki](https://github.com/IT2901-SINTEF01/backend/wiki/How-to-write-a-wiki)
+[How to write a wiki](https://github.com/IT2901-SINTEF01/frontend/wiki/How-to-write-a-wiki)
