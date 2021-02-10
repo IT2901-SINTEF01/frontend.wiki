@@ -1,5 +1,5 @@
 [Home](https://github.com/IT2901-SINTEF01/frontend/wiki)
-- [Architecture](https://github.com/IT2901-SINTEF01/frontend/wiki/Architecture)
+- [Project Overview](https://github.com/IT2901-SINTEF01/frontend/wiki/Architecture)
   - [Visualisation tools](https://github.com/IT2901-SINTEF01/frontend/wiki/Visualisation-tools)
 
 
