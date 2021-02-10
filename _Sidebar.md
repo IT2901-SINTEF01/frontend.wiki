@@ -1,7 +1,12 @@
 [Home](https://github.com/IT2901-SINTEF01/frontend/wiki)
 - [Project Overview](https://github.com/IT2901-SINTEF01/frontend/wiki/Project-Overview)
   - [Visualisation tools](https://github.com/IT2901-SINTEF01/frontend/wiki/Visualisation-tools)
+  - [Architecture](https://github.com/IT2901-SINTEF01/frontend/wiki/Architecture)
+  - [Code Style](https://github.com/IT2901-SINTEF01/frontend/wiki/Code-Style)
+  - [Folder Structure](https://github.com/IT2901-SINTEF01/frontend/wiki/Folder-Structure)
 - [CI/CD](https://github.com/IT2901-SINTEF01/frontend/wiki/Continous-Integration-and-Continous-Development)
+  - [Continous Integration](https://github.com/IT2901-SINTEF01/frontend/wiki/Continous-Integration)
+  - [Testing](https://github.com/IT2901-SINTEF01/frontend/wiki/Testing)
 
 
 
