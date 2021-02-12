@@ -1,6 +1,6 @@
 ## Continous Integration
 
-This page will give a general overview of how we have set up our CI. The CI configuration file can by found within [.github/worksflows/ci.yml](https://github.com/IT2901-SINTEF01/frontend/blob/master/.github/workflows/ci.yml).
+This page will give a general overview of how we have set up our CI. The CI configuration file can by found at [.github/worksflows/ci.yml](https://github.com/IT2901-SINTEF01/frontend/blob/master/.github/workflows/ci.yml).
 
 ### Workflows
 
