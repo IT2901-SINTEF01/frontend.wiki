@@ -9,6 +9,6 @@ Visx is a collection of reusable low-level visualisation components. This gives 
 [Gallery](https://airbnb.io/visx/gallery)
 
 ### Backup: [Recharts](https://github.com/recharts/recharts)
-Recharts will be used as a backup and a supplement for Visx. Designing our own library in visx will be time consuming since we have build each component ourselves. We will try to create some great custom components with Visx, but supplement with Recharts when we don't have time or find it to challenging. Recharts is a composable high-level charting library built on React components. This makes it super easy to implement but harder to customise to the application. 
+Recharts will be used as a backup and a supplement for Visx. Designing our own library in visx will be time-consuming since we have build each component ourselves. We will try to create some great custom components with Visx, but supplement with Recharts when we don't have time or find it to challenging. Recharts is a composable high-level charting library built on React components. This makes it super easy to implement but harder to customise to the application. 
 
 [Documentation](https://recharts.org/en-US/guide)
