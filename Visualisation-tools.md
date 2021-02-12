@@ -3,7 +3,7 @@ This page describes the different visualisation tools used on the frontend. The 
 
 ### Main: [Visx](https://github.com/airbnb/visx)
 Visx will be used as the main library to create our own custom reusable chart library. It is created by Airbnb and V.1.0 was released september 22. 2020. Visx was formerly known as vx and has been used in production at Airbnb for 3 years.  
-Visx is a collection of reusable low-level visualization components. This gives us the freedom to create our own chart library which is designed for our application. The very popular lov level visualisation tool [D3](https://github.com/d3/d3) was also considered, but visx was chosen since it solves the challenges where D3 and React both want to own DOM manipulation by only using D3 for the math and React for the DOM. It is created for React and uses the same standard APIs. 
+Visx is a collection of reusable low-level visualisation components. This gives us the freedom to create our own chart library which is designed for our application. The very popular low-level visualisation tool [D3](https://github.com/d3/d3) was also considered, but visx was chosen since it solves the challenges where D3 and React both want to own DOM manipulation by only using D3 for the math and React for the DOM. It is created for React and uses the same standard APIs. 
 
 [Documentation](https://airbnb.io/visx/docs)
 [Gallery](https://airbnb.io/visx/gallery)
