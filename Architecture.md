@@ -6,11 +6,11 @@ This page will give an overview of the frontend architecture.
 
 ### Apollo Client
 The data transfer between backend and frontend will be handled by [Apollo Client](https://www.apollographql.com/docs/react/) with [GraphQL](https://graphql.org/). GraphQL is a query language for APIs and a runtime for fulfilling those queries with your existing data. GraphQL gives clients the power to ask for exactly what they need and nothing more. This solves some of the downsides with REST like over-fetching while saving bandwidth and reducing waterfall requests.
+
 Apollo Client presents a simple developer API for performing GraphQL queries and mutations through a set of React hooks that have built-in support for handling the three stages of a network request; loading, success and error. Apollo Client uses a normalized, [in-memory cache](https://www.apollographql.com/docs/react/caching/cache-configuration/) to dramatically speed up the execution of queries that don't rely on real-time data.
 
 ### State manager
 [TODO]
 
-### [Storybook](https://storybook.js.org)
-Storybook will be used during the development process to enable development of components in isolation. It will also provide 
-end-users with a catalogue of available components they could embed on their own sites.
+### Storybook
+[Storybook](https://storybook.js.org) will be used during the development process to enable development of components in isolation. It will also provide end-users with a catalogue of available components they could embed on their own sites.
