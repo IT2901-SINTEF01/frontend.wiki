@@ -6,7 +6,7 @@ React will be used to develop the frontend of our application. React is a JavaSc
 
 ### [Apollo](https://www.apollographql.com/docs/react/)
 The data transfer between backend and frontend will be handled by Apollo Client with [GraphQL](https://graphql.org/). GraphQL is a query language for APIs and a runtime for fulfilling those queries with your existing data. GraphQL gives clients the power to ask for exactly what they need and nothing more. This solves some of the downsides with REST like over-fetching while saving bandwidth and reducing waterfall requests.
-Apollo Client presents a simple developer API for performing GraphQL queries and mutations through a set of React hooks that have built-in support for handling the three stages of a network request; loading, success and error. Apollo Client uses a normalized, (in-memory cache)[https://www.apollographql.com/docs/react/caching/cache-configuration/] to dramatically speed up the execution of queries that don't rely on real-time data.
+Apollo Client presents a simple developer API for performing GraphQL queries and mutations through a set of React hooks that have built-in support for handling the three stages of a network request; loading, success and error. Apollo Client uses a normalized, [in-memory cache](https://www.apollographql.com/docs/react/caching/cache-configuration/) to dramatically speed up the execution of queries that don't rely on real-time data.
 
 ### State manager
 [TODO]
