@@ -56,5 +56,6 @@ Secondary.args = { background: 'green', label: '😄👍😍💯' };
 export const Tertiary = Template.bind({});
 Tertiary.args = { ...Primary.args, label: '📚📕📈🤓' };
 ```
+You will be able to view the components in your Storybook at http://localhost:6006 now. 
 
 Read more here: [How to write stories](https://storybook.js.org/docs/react/writing-stories/introduction).
