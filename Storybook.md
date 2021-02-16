@@ -12,6 +12,7 @@ yarn storybook
 Then you can view your Storybook at http://localhost:6006
 
 ### Creating Stroybooks
+From [How to write stories](https://storybook.js.org/docs/react/writing-stories/introduction)
 All storybooks should be saved in _src/stories/_. The file should be named _"Component name".stories.tsx_.
 Import the component and the component's props, Meta and Story.
 ```
