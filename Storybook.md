@@ -13,7 +13,7 @@ Then you can view your Storybook at http://localhost:6006
 
 ### Creating Stroybooks
 All storybooks should be saved in _src/stories/_. The file should be named _"Component name".stories.tsx_.
-Import the component and interface/type for the component's props, Meta and Story.
+Import the component and the component's props, Meta and Story.
 ```
 import { Meta } from '@storybook/react/types-6-0';
 import { Story } from '@storybook/react';
