@@ -5,7 +5,7 @@ The following section will describe how [Storybook](https://storybook.js.org/) c
 To start Storybooks
 Launch your local instance of Storybook with:
 
-```
+```bash
 yarn storybook
 ```
 
@@ -15,15 +15,16 @@ Then you can view your Storybook at http://localhost:6006
 
 All storybooks should be saved in _src/stories/_. The file should be named _"Component name".stories.tsx_.
 Import the component and the component's props, Meta and Story.
-```
+
+```typescript
 import { Meta } from '@storybook/react/types-6-0';
 import { Story } from '@storybook/react';
 import ComponentName, { ComponentProps } from '../components/ComponentName';
 ```
 
-The default export metadata controls how Storybook lists your stories and provides information used by addons. For example, here’s the default export for a story file _Component.stories.tsx:_
+The default export metadata controls how Storybook lists your stories and provides information used by addons. For example, here’s the default export for a story file `Component.stories.tsx`:
 
-```
+```typescript
 export default {
     title: 'Component/ComponentName',
     component: ComponentName,
@@ -33,7 +34,7 @@ There are multiple ways to create a story, so you may want to read the [document
 
 A story is a function that describes how to render a component. You can have multiple stories per component. The simplest way to create stories is to render a component with different arguments multiple times.
 
-```
+```typescript
 export const Primary: React.VFC<ComponentProps> = () => <Component background="#ff0" label="Button" />;
 export const Secondary: React.VFC<ComponentProps> = () => <Component background="#ff0" label="😄👍😍💯" />;
 export const Tertiary: React.VFC<ComponentProps> = () => <Component background="#ff0" label="📚📕📈🤓" />
@@ -41,8 +42,8 @@ export const Tertiary: React.VFC<ComponentProps> = () => <Component background="
 
 You can also refine this pattern by defining a master template for a component’s stories that allows you to pass in args. This reduces the unique code you’ll need to write and maintain for each story.
 
-```
-/ We create a “template” of how args map to rendering
+```typescript
+// We create a “template” of how args map to rendering
 const Template: Story<ComponentProps> = (args) => <Component {...args} />;
 
 // Each story then reuses that template
