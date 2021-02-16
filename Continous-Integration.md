@@ -8,4 +8,4 @@ We have decided to go for having just one workflow, this can help reduce the tim
 
 ### Jobs
 
-The project consists of three jobs ```build-project```, ```run-linters``` and ```run-tests```. We also utilise caching so that we do not have install the Node.js dependencies on each job run if we haven't changed them. 
+The project consists of three jobs ```build-project```, ```run-linters``` and ```run-tests```. We also utilise caching so that we do not have install the Node.js dependencies or Cypress on each job run if we haven't changed them. 
