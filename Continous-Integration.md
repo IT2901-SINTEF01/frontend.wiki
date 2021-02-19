@@ -6,7 +6,7 @@ This page will give a general overview of how we have set up our CI. The CI conf
 
 We have decided to go for having just one workflow, this can help reduce the time it takes to run all the jobs. We have named the workflow ```Verify build``` and it's purpose is to check if the project builds, and then run the test suite. The workflow is also configured to run everytime you push a set of commits to GitHub. 
 
-We have also decided to use [Sider](https://sider.review/) for linting, because it gives us a good interface to review our errors and it saves us a lot of time which we would had used for setting up a linter in Github Actions.
+We have also decided to use [Sider](https://sider.review/) for linting, because it gives us a good interface to review our errors and it saves us a lot of time which we would had used for setting up a linter in Github Actions. You can find the Sider configuration in [sider.yml](https://github.com/IT2901-SINTEF01/frontend/blob/master/sider.yml).
 
 ### Jobs
 
