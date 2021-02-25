@@ -8,32 +8,43 @@ This section contains information about the basic foundation on which the entire
 #### Dashboard
 The application is based around the concept of a dashboard, where the user will fill an empty "canvas" with selected data found within the _Data Explorer_ 
 
-_Dashboard_:
+_Dashboard:_
 
+<img width="1000" alt="Screenshot 2021-02-25 at 18 16 51" src="https://user-images.githubusercontent.com/44232876/109197427-42d8b000-779d-11eb-9221-65b8964b4afb.png"> 
 
 #### Data Explorer
 The Data Explorer section of the application is where the user finds and selects data that is to be visualised on the dashboard. 
 
 _Data Explorer:_
 
+<img width="1000" alt="Screenshot 2021-02-25 at 18 16 11" src="https://user-images.githubusercontent.com/44232876/109197483-5421bc80-779d-11eb-8e1b-3172a300d6cc.png">
+
 #### Visualisation Editor
 The Visualisation Editor will be shown if the user presses one of the visualisation-components, either from the dashboard or from the Data Explorer. Here the user will be able to modify the component to suit specific needs, and eventually add/remove the component from the current dashboard. 
 
 _Visualisation Editor:_
 
-#### Empty States
-The user will be greeted with an empty dashboard upon entering the application for the first time. There will be an informational message on how to get started whenever the dashboard is empty. 
-
-_Empty state of Dashboard:_
+<img width="1000" alt="Screenshot 2021-02-25 at 18 17 07" src="https://user-images.githubusercontent.com/44232876/109197526-64399c00-779d-11eb-8ceb-ff0315b792cf.png">
 
 #### Components
 The primary components that can be added to the dashboard can be set to three different sizes: small, medium and large. The data visualised, such as a graph, diagram etc. will be three different sizes based on the size chosen for the component. For example, a small component will only be able to hold a small graph. A medium component can hold a medium sized graph without text, or a small sized graph with custom text. A large component can either hold a large sized graph without text, or a medium sized graph with custom text. 
 
 _Primary component system:_
 
+<img width="892" alt="Screenshot 2021-02-25 at 18 18 08" src="https://user-images.githubusercontent.com/44232876/109197109-e5446380-779c-11eb-96b7-1e6877edbdfb.png">
+
 In addition, the large components have the ability to be expanded. This means the component takes up two thirds of the dashboard upon expansion. 
 
 _Example of large component expansion:_
+
+<img width="1000" alt="Screenshot 2021-02-25 at 18 17 19" src="https://user-images.githubusercontent.com/44232876/109197208-01e09b80-779d-11eb-91ab-0e48f70b1088.png">
+
+#### Empty States
+The user will be greeted with an empty dashboard upon entering the application for the first time. There will be an informational message on how to get started whenever the dashboard is empty. 
+
+_Empty state of Dashboard:_
+
+<img width="1000" alt="Screenshot 2021-02-25 at 18 15 31" src="https://user-images.githubusercontent.com/44232876/109197359-29cfff00-779d-11eb-9267-c6b57cfbce62.png">
 
 ### Figma file setup
 The prototype  is based on components that can be found within the _components_ page. The main prototype design is found under the _main_ page.
