@@ -33,6 +33,7 @@ _Primary component system:_
 
 <img width="892" alt="Screenshot 2021-02-25 at 18 18 08" src="https://user-images.githubusercontent.com/44232876/109197109-e5446380-779c-11eb-96b7-1e6877edbdfb.png">
 
+
 In addition, the large components have the ability to be expanded. This means the component takes up two thirds of the dashboard upon expansion. 
 
 _Example of large component expansion:_
