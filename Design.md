@@ -45,20 +45,23 @@ The user will be greeted with an empty dashboard upon entering the application f
 _Empty state of Dashboard:_
 
 <img width="1000" alt="Screenshot 2021-02-25 at 18 15 31" src="https://user-images.githubusercontent.com/44232876/109197359-29cfff00-779d-11eb-9267-c6b57cfbce62.png">
+
 #### Errors and loading
 All components and pages show a loading-spinner while loading external data. If there are issues regarding data retrieval, components and pages will generate an error message. A card informing users of what kind of issue is causing the failure will also show in the top right-hand corner.  Note that in the examples below, only component-loading and component-errors are presented. The same designs are used on entire pages as well.
+
 
 _Component with loading-spinner:_
 
 <img width="801" alt="Screenshot 2021-03-05 at 19 36 41" src="https://user-images.githubusercontent.com/44232876/110159089-84dfa280-7dea-11eb-9c4c-9c6b742c7f30.png">
 
+
 _Component with an error message:_
 
-<img width="809" alt="Screenshot 2021-03-05 at 19 17 58" src="https://user-images.githubusercontent.com/44232876/110159092-85783900-7dea-11eb-88d8-4f6b645b9823.png">
+<img width="801" alt="Screenshot 2021-03-05 at 19 37 00" src="https://user-images.githubusercontent.com/44232876/110159093-85783900-7dea-11eb-8a60-620c952044f0.png">
 
 _A simple page informing users of server issues:_ 
 
-<img width="801" alt="Screenshot 2021-03-05 at 19 37 00" src="https://user-images.githubusercontent.com/44232876/110159093-85783900-7dea-11eb-8a60-620c952044f0.png">
+<img width="809" alt="Screenshot 2021-03-05 at 19 17 58" src="https://user-images.githubusercontent.com/44232876/110159092-85783900-7dea-11eb-88d8-4f6b645b9823.png">
 
 #### Dark Mode
 The application will support dark mode at a later stage of development. This will be toggled within application settings (settings can be found under the hamburger menu located in the dashboard).
