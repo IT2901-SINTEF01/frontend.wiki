@@ -9,7 +9,7 @@ The application is based around the concept of a dashboard, where the user will 
 
 _Dashboard:_
 
-<img width="1000" alt="Screenshot 2021-02-25 at 18 16 51" src="https://user-images.githubusercontent.com/44232876/109197427-42d8b000-779d-11eb-9221-65b8964b4afb.png"><br />
+<img width="1000" alt="Screenshot 2021-02-25 at 18 16 51" src="https://user-images.githubusercontent.com/44232876/109197427-42d8b000-779d-11eb-9221-65b8964b4afb.png"> 
 
 #### Data Explorer
 The Data Explorer section of the application is where the user finds and selects data to be visualised on the dashboard. 
