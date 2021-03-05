@@ -1,4 +1,3 @@
-
 ## Design
 This page contains information about everything related to the design of the product.
 
@@ -13,27 +12,27 @@ _Dashboard:_
 <img width="1000" alt="Screenshot 2021-02-25 at 18 16 51" src="https://user-images.githubusercontent.com/44232876/109197427-42d8b000-779d-11eb-9221-65b8964b4afb.png"> 
 
 #### Data Explorer
-The Data Explorer section of the application is where the user finds and selects data that is to be visualised on the dashboard. 
+The Data Explorer section of the application is where the user finds and selects data to be visualised on the dashboard. 
 
 _Data Explorer:_
 
 <img width="1000" alt="Screenshot 2021-02-25 at 18 16 11" src="https://user-images.githubusercontent.com/44232876/109197483-5421bc80-779d-11eb-8e1b-3172a300d6cc.png">
 
 #### Visualisation Editor
-The Visualisation Editor will be shown if the user presses one of the visualisation-components, either from the dashboard or from the Data Explorer. Here the user will be able to modify the component to suit specific needs, and eventually add/remove the component from the current dashboard. 
+The Visualisation Editor is shown if the user presses one of the visualisation-components. This can be done either from the dashboard or from the Data Explorer. Here, the user can modify the component to suit specific needs and eventually add/remove the component from the current dashboard. 
 
 _Visualisation Editor:_
 
 <img width="1000" alt="Screenshot 2021-02-25 at 18 17 07" src="https://user-images.githubusercontent.com/44232876/109197526-64399c00-779d-11eb-8ceb-ff0315b792cf.png">
 
 #### Components
-The primary components that can be added to the dashboard can be set to three different sizes: small, medium and large. The data visualised, such as a graph, diagram etc. will be three different sizes based on the size chosen for the component. For example, a small component will only be able to hold a small graph. A medium component can hold a medium sized graph without text, or a small sized graph with custom text. A large component can either hold a large sized graph without text, or a medium sized graph with custom text. 
+The primary components that can be added to the dashboard can be set to three different sizes: small, medium and large. The data visualised, such as a graph or diagram, will be three different sizes based on the component's size. For example, a small component will only be able to hold a small graph. A medium component can hold a medium-sized graph without text or a small-sized graph with custom text. A large component can either hold a large-sized graph without text or a medium-sized graph with custom text. 
 
 _Primary component system:_
 
 <img width="892" alt="Screenshot 2021-02-25 at 18 18 08" src="https://user-images.githubusercontent.com/44232876/109197109-e5446380-779c-11eb-96b7-1e6877edbdfb.png">
 
-In addition, the large components have the ability to be expanded. This means the component takes up two thirds of the dashboard upon expansion. 
+In addition, large components have the ability to be expanded. This means the component takes up two-thirds of the dashboard upon expansion. 
 
 _Example of large component expansion:_
 
@@ -68,15 +67,15 @@ The application will support dark mode at a later stage of development. This wil
 
 _Example of the dashboard with dark mode toggled on:_
 
-<img width="881" alt="Screenshot 2021-03-05 at 19 11 17" src="https://user-images.githubusercontent.com/44232876/110155985-b6ef0580-7de6-11eb-966f-d617b866a091.png">
+<img width="862" alt="Screenshot 2021-03-05 at 19 43 56" src="https://user-images.githubusercontent.com/44232876/110159645-45fe1c80-7deb-11eb-826e-ef48d9c563fc.png">
 
 ### Figma file setup
-The prototype  is based on components that can be found within the _components_ page. The main prototype design is found under the _main_ page.
+The prototype is based on components that can be found on the _components_ page. The main prototype design is located under the _main_ page.
 
 #### Naming convention
-All elements, components, frames and pages should be named in a similar fashion: 
-* the first letter should be capitalised
-* every extension should be marked with a space, followed by _/_, followed by a space
+All elements, components, frames and pages should be named similarly: 
+* the first letter should be capitalised.
+* every extension should be marked with a space, followed by _/_, followed by a space.
 
 _Example:_ Dashboard / Empty state / On hover
 
