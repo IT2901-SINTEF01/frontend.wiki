@@ -32,7 +32,7 @@ export default {
 ```
 There are multiple ways to create a story, so you may want to read the [documentation](https://storybook.js.org/docs/react/get-started/introduction).
 
-A story is a function that describes how to render a component. You can have multiple stories per component. The simplest way to create stories is to render a component with different arguments multiple times.
+A story is a function that describes how to render a component. One can have multiple stories per component. The simplest way to create stories is to render a component with different arguments multiple times.
 
 ```typescript
 export const Primary: React.VFC<ComponentProps> = () => <Component background="#ff0" label="Button" />;
