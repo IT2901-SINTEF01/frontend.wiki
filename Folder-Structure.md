@@ -1,6 +1,6 @@
 ## Folder Structure
 
-This page will give a general overview of the different main folders in the project.
+This page gives a general overview of the primary folders in the project.
 
 ### Folders 
 - [.github](https://github.com/IT2901-SINTEF01/frontend/tree/master/.github)
@@ -17,10 +17,10 @@ This page will give a general overview of the different main folders in the proj
 ### Atomic design
 We have decided to go for an atomic design structure for the components residing inside the [src](https://github.com/IT2901-SINTEF01/frontend/tree/master/src) folder. This means that we split our components into three different categories:
 * Atoms:
-  * The most basic component, it is not possible to split up an atom into more components. Atoms are entirely self-contained. Examples of what an atom could be are a button, a label or a text input field. Atoms can include basic styling, like fonts, colours and animations.
+  * The most basic component, it is not possible to split an atom into more components. Atoms are entirely self-contained. Examples of what an atom could be are a button, a label or a text input field. Atoms can include basic styling, like fonts, colours and animations.
 * Molecules:
-  * Single atoms flying around are not very useful for us. So we create molecules by bonding atoms together, to create basic components with simple usecases. An example of this could be combining a button, an input field and a label to create a nice searchbar. Molecules are also responsible for passing data down to their atoms. 
+  * Single atoms flying around are not very useful for us. So we create molecules by bonding atoms together to create basic components with simple use cases. An example of this could be combining a button, an input field and a label to make a search bar. Molecules are also responsible for passing data down to their atoms. 
 * Organisms:
-  * An organism is the most complex type of component, consisting of multiple molecules (and/or atoms) to create an entire page. This could be a dashboard or a frontpage.
+  * An organism is the most complex component, consisting of multiple molecules (and/or atoms) to create an entire page. This could be a dashboard or a frontpage.
 
-By using an atomic design we promote reusability and make it a lot easier to keep our stylings consistant.
+By using an atomic design, we promote reusability and make it easier to keep our styling consistent.
