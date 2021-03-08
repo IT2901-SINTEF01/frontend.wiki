@@ -58,7 +58,7 @@ _Component with an error message:_
 
 <img width="801" alt="Screenshot 2021-03-05 at 19 37 00" src="https://user-images.githubusercontent.com/44232876/110159093-85783900-7dea-11eb-8a60-620c952044f0.png">
 
-_A simple page informing users of server issues:_ 
+_A simple page informing users of a URL-path issue:_ 
 
 <img width="809" alt="Screenshot 2021-03-05 at 19 17 58" src="https://user-images.githubusercontent.com/44232876/110159092-85783900-7dea-11eb-88d8-4f6b645b9823.png">
 
