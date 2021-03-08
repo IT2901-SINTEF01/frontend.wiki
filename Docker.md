@@ -1,4 +1,4 @@
-On pushes and pull requests, Github Actions will build a production build of the code base, and publish to Github Container Registry. You may use these images to quickly test out the new builds.
+Github Actions will build a production build of the codebase on push and pull requests and publish to the Github Container Registry. You may use these images to quickly test out the new builds.
 
 You can find the packages [here](https://github.com/orgs/IT2901-SINTEF01/packages?repo_name=frontend).
 
