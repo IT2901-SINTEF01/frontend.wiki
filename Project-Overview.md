@@ -9,3 +9,4 @@ Pages:
 - [Folder Structure](https://github.com/IT2901-SINTEF01/frontend/wiki/Folder-Structure)
 - [Storybook](https://github.com/IT2901-SINTEF01/frontend/wiki/Storybook)
 - [Design](https://github.com/IT2901-SINTEF01/frontend/wiki/Design)
+- [Enviroment variables](https://github.com/IT2901-SINTEF01/frontend/wiki/Environment-variables)
