@@ -84,6 +84,7 @@ _Example:_ Dashboard / Empty state / On hover - without text
 All elements, components, frames and pages should aim to be as neat and concise as possible. This should be done by grouping where necessary, and naming groups in accordance with the naming convention. 
 
 _Example of an orderly structured component:_
+
 <img width="358" alt="Screenshot 2021-03-19 at 11 39 52" src="https://user-images.githubusercontent.com/44232876/111769917-11d63180-88aa-11eb-8ead-5f7d22981ce2.png">
 
 ### Links
