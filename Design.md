@@ -76,8 +76,14 @@ The prototype is based on components that can be found on the _components_ page.
 All elements, components, frames and pages should be named similarly: 
 * the first letter should be capitalised.
 * every extension should be marked with a space, followed by _/_, followed by a space.
+* if the name needs an extension appended to the end, such as "with text"/"without text" this should be added with a _-_.
 
-_Example:_ Dashboard / Empty state / On hover
+_Example:_ Dashboard / Empty state / On hover - without text
+
+#### Component set up
+All elements, components, frames and pages should aim to be as neat and concise as possible. This should be done by grouping where necessary, and naming groups in accordance with the naming convention. 
+
+_Example of an orderly structured component:_
 
 ### Links
 All links related to the design and product prototype:
