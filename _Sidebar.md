@@ -11,7 +11,7 @@
   - [Continous Integration](https://github.com/IT2901-SINTEF01/frontend/wiki/Continous-Integration)
   - [Testing](https://github.com/IT2901-SINTEF01/frontend/wiki/Testing)
   - [Docker](https://github.com/IT2901-SINTEF01/frontend/wiki/Docker)
-  - [Vercel](https://github.com/IT2901-SINTEF01/frontend/wiki/Netlify)
+  - [Netlify](https://github.com/IT2901-SINTEF01/frontend/wiki/Netlify)
 
 
 
