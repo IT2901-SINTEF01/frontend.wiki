@@ -1,0 +1,68 @@
+## "data-visualisation-platform"
+This page will give an introduction to the different components one can import from our [NPM package](https://www.npmjs.com/package/data-visualisation-platform).
+
+### Visualiser Provider
+```JSX
+import { VisualiserProvider } from 'data-visualisation-platform';
+```
+For the charts to get data from our backend children of the Visualiser Provider. We would recommend just wrapping the root component, so that all charts use the same provider. 
+
+#### Example 
+
+```JSX
+import { VisualiserProvider } from 'data-visualisation-platform';
+
+const App: React.FC = () => {
+    return (
+        <VisualiserProvider>
+            <Charts />
+        </VisualiserProvider>
+    );
+};
+```
+
+### MetApi
+```JSX
+import { MetApi } from 'data-visualisation-platform';
+```
+This component lets you choose different visualisations for weather data from meteorologisk institutt. You can choose between using a line (MetApi.Line) chart or threshold chart (MetApi.Threshold).
+
+#### Example
+```JSX
+import { MetApi } from 'data-visualisation-platform';
+
+<MetApi.Line width={600} height={200} />
+<MetApi.Threshold width={600} height={200} yLabel={'Weather'} />
+```
+
+### SsbBefolkning
+```JSX
+import { SsbBefolkning } from 'data-visualisation-platform';
+```
+This component lets you choose different visualisations for population data from SSB. You can choose between using a line (SsbBefolkning.Line) chart or threshold chart (SsbBefolkning.Threshold).
+
+#### Example
+```JSX
+import { SsbBefolkning } from 'data-visualisation-platform';
+
+<SsbBefolkning.Line width={1000} height={500} strokeColor={'#E9967A'} />
+<SsbBefolkning.Threshold width={600} height={200} yLabel={'Population'} aboveThresholdColor={'#00BFFF'} />
+```
+
+### Props
+Line:
+* _width_ (Mandatory): Width of component in px
+* _height_ (Mandatory): Height of component in px
+* _yLabel_: Label for the y-axis
+* _strokecolor_: Color of the line
+* _colorBottom_: Color that fades towards the bottom of the chart
+
+Threshold:
+* _width_ (Mandatory): Width of component in px
+* _height_ (Mandatory): Height of component in px
+* _yLabel_: Label for the y-axis
+* _thresholdValue_: Where the threshold should be sat
+* _aboveThresholdColor_: Color above the threshold line
+* _belowThresholdColor_: Color below the threshold line
+
+
