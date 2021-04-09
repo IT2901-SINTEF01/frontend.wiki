@@ -5,7 +5,7 @@ This page will give an introduction to the different components one can import f
 ```JSX
 import { VisualiserProvider } from 'data-visualisation-platform';
 ```
-For the charts to get data from our backend children of the Visualiser Provider. We would recommend just wrapping the root component, so that all charts use the same provider. 
+For the charts to get data from our backend they have to be children of the Visualiser Provider. We would recommend just wrapping the root component, so that all charts use the same provider. 
 
 #### Example 
 
