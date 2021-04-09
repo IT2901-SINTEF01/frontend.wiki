@@ -65,4 +65,8 @@ Threshold:
 * _aboveThresholdColor_: Color above the threshold line
 * _belowThresholdColor_: Color below the threshold line
 
-
+### How can a contributer update the package
+1. Increase the [version tag](https://docs.npmjs.com/about-semantic-versioning) in `package.json`
+2. Make sure everything works
+3. `yarn build-rollup`
+4. `npm publish`
