@@ -25,7 +25,7 @@ const App: React.FC = () => {
 ```JSX
 import { MetApi } from 'data-visualisation-platform';
 ```
-This component lets you choose different visualisations for weather data from meteorologisk institutt. You can choose between using a line (MetApi.Line) chart or threshold chart (MetApi.Threshold).
+This component lets you choose different visualisations for weather data from meteorologisk institutt. You can choose between using a line chart (MetApi.Line) or a threshold chart (MetApi.Threshold).
 
 #### Example
 ```JSX
@@ -39,7 +39,7 @@ import { MetApi } from 'data-visualisation-platform';
 ```JSX
 import { SsbBefolkning } from 'data-visualisation-platform';
 ```
-This component lets you choose different visualisations for population data from SSB. You can choose between using a line (SsbBefolkning.Line) chart or threshold chart (SsbBefolkning.Threshold).
+This component lets you choose different visualisations for population data from SSB. You can choose between using a line chart (SsbBefolkning.Line) or a threshold chart (SsbBefolkning.Threshold).
 
 #### Example
 ```JSX
