@@ -54,8 +54,10 @@ Line:
 * _width_ (Mandatory): Width of component in px
 * _height_ (Mandatory): Height of component in px
 * _yLabel_: Label for the y-axis
-* _strokecolor_: Color of the line
-* _colorBottom_: Color that fades towards the bottom of the chart
+* _strokeColor_: Color of the line
+* _markerColor_: Color of the graph points
+* _title_: Title of the graph
+
 
 Threshold:
 * _width_ (Mandatory): Width of component in px
@@ -64,6 +66,7 @@ Threshold:
 * _thresholdValue_: Where the threshold should be sat
 * _aboveThresholdColor_: Color above the threshold line
 * _belowThresholdColor_: Color below the threshold line
+* _strokeColor_: Color of the line
 
 ### How can a contributer update the package
 1. Make sure you are logged in to npm: `npm adduser`
