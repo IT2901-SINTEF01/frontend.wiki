@@ -31,8 +31,8 @@ This component lets you choose different visualisations for weather data from me
 ```JSX
 import { MetApi } from 'data-visualisation-platform';
 
-<MetApi.Line width={600} height={200} />
-<MetApi.Threshold width={600} height={200} yLabel={'Weather'} />
+<MetApi.Line width={600} height={200} lat={63} lon={10} />
+<MetApi.Threshold width={600} height={200} yLabel={'Weather'} lat={63} lon={10} />
 ```
 
 ### SsbBefolkning
@@ -45,8 +45,8 @@ This component lets you choose different visualisations for population data from
 ```JSX
 import { SsbBefolkning } from 'data-visualisation-platform';
 
-<SsbBefolkning.Line width={1000} height={500} strokeColor={'#E9967A'} />
-<SsbBefolkning.Threshold width={600} height={200} yLabel={'Population'} aboveThresholdColor={'#00BFFF'} />
+<SsbBefolkning.Line width={1000} height={500} strokeColor={'#E9967A'} municipalities={'Bærum'} />
+<SsbBefolkning.Threshold width={600} height={200} yLabel={'Population'} aboveThresholdColor={'#00BFFF'} municipalities={'Bærum'} />
 ```
 
 ### Props
