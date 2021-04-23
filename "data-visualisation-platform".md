@@ -45,8 +45,8 @@ This component lets you choose different visualisations for population data from
 ```JSX
 import { SsbBefolkning } from 'data-visualisation-platform';
 
-<SsbBefolkning.Line width={1000} height={500} strokeColor={'#E9967A'} municipalities={['Bærum']} />
-<SsbBefolkning.Threshold width={600} height={200} yLabel={'Population'} aboveThresholdColor={'#00BFFF'} municipalities={['Bærum']} />
+<SsbBefolkning.Line width={1000} height={500} strokeColor={'#E9967A'} municipalities={['K-3024']} />
+<SsbBefolkning.Threshold width={600} height={200} yLabel={'Population'} aboveThresholdColor={'#00BFFF'} municipalities={['K-3024']} />
 ```
 
 ### Props
@@ -77,7 +77,7 @@ MetApi:
 * _lon_ (Mandatory): Define longitude of weather data in number type (for example 10)
 
 Ssb: 
-* _municipalities_ (Mandatory): List of municipalites (for example ['Oslo'])
+* _municipalities_ (Mandatory): List of municipalites numbers (for example ['K-3024'])
 
 
 ### How can a contributer update the package
