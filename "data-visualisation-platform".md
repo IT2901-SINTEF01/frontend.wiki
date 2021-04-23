@@ -50,6 +50,9 @@ import { SsbBefolkning } from 'data-visualisation-platform';
 ```
 
 ### Props
+
+#### Chart specific 
+
 Line:
 * _width_ (Mandatory): Width of component in px
 * _height_ (Mandatory): Height of component in px
@@ -57,7 +60,6 @@ Line:
 * _strokeColor_: Color of the line
 * _markerColor_: Color of the graph points
 * _title_: Title of the graph
-
 
 Threshold:
 * _width_ (Mandatory): Width of component in px
@@ -67,6 +69,16 @@ Threshold:
 * _aboveThresholdColor_: Color above the threshold line
 * _belowThresholdColor_: Color below the threshold line
 * _strokeColor_: Color of the line
+
+
+#### Data source specific
+MetApi: 
+* _lat_ (Mandatory): Define latitude of weather data in number type (for example 63)
+* _lon_ (Mandatory): Define longitude of weather data in number type (for example 10)
+
+Ssb: 
+* _municipalities_ (Mandatory): List of municipalites (for example ['Oslo'])
+
 
 ### How can a contributer update the package
 1. Make sure you are logged in to npm: `npm adduser`
