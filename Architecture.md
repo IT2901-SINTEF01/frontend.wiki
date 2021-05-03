@@ -10,7 +10,7 @@ The data transfer between backend and frontend is handled by [Apollo Client](htt
 Apollo Client presents a simple developer API for performing GraphQL queries and mutations through a set of React hooks with built-in support for handling the three stages of a network request; loading, success and error. Apollo Client uses a normalised, [in-memory cache](https://www.apollographql.com/docs/react/caching/cache-configuration/) to dramatically speed up the execution of queries that don't rely on real-time data.
 
 ### State manager
-We will also use Apollo for state management to avoid unnecessary packages. 
+We chose to use Redux for state management. 
 
 ### Storybook
 [Storybook](https://storybook.js.org) will be used during the development process to enable the development of components in isolation. It will also provide end-users with a catalogue of available components they could embed on their own sites.
