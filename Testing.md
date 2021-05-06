@@ -10,7 +10,11 @@ We have decided to go for [Cypress](https://www.cypress.io/) as our testing fram
 The tests will reside in the ```cypress``` folder in the source directory.
 
 ### How can I run them?
-You can run the tests with 
+You first have to start the frontend with
+```bash
+yarn start
+```
+Then you can run the tests with 
 ```bash
 yarn test
 ```
