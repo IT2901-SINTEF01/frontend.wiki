@@ -8,7 +8,8 @@ visx is a collection of reusable low-level visualisation components. This gives 
 [Documentation](https://airbnb.io/visx/docs)
 [Gallery](https://airbnb.io/visx/gallery)
 
-### Backup: [Recharts](https://github.com/recharts/recharts)
-Recharts will be used as a backup and a supplement for visx. Designing our own library in visx will be time-consuming since we have to build each component ourselves. We will try to create some great custom components with visx but supplement with Recharts when we don't have time or find it too challenging. Recharts is a composable high-level charting library built on React components. This makes it super easy to implement but harder to customise to the application. 
+### Backup: [Plolty.js](https://plotly.com/javascript/)
+Plotly.js is a high-level, declarative charting library built on top of D3 \cite{plotly}. This means that the library contained pre-built visualisations which will reduce the development time, but limits the ability of designing custom charts. Visualisations created with Plotly.js can be embedded in React applications with a Plotly.js React [component](https://plotly.com/javascript/react/). It also supports features like, exporting to PNG and inspecting data over time by zooming and panning, which automatically resolved two of the user stories. 
 
-[Documentation](https://recharts.org/en-US/guide)
+
+[Documentation](https://plotly.com/javascript/)
