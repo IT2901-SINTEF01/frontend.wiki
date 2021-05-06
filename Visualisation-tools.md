@@ -8,8 +8,8 @@ visx is a collection of reusable low-level visualisation components. This gives 
 [Documentation](https://airbnb.io/visx/docs)
 [Gallery](https://airbnb.io/visx/gallery)
 
-### Backup: [Plolty.js](https://plotly.com/javascript/)
-Plotly.js is a high-level, declarative charting library built on top of D3 \cite{plotly}. This means that the library contained pre-built visualisations which will reduce the development time, but limits the ability of designing custom charts. Visualisations created with Plotly.js can be embedded in React applications with a Plotly.js React [component](https://plotly.com/javascript/react/). It also supports features like, exporting to PNG and inspecting data over time by zooming and panning, which automatically resolved two of the user stories. 
+### Backup: [Plotty.js](https://plotly.com/javascript/)
+Plotly.js is a high-level, declarative charting library built on top of D3 . This means that the library contained pre-built visualisations which will reduce the development time, but limits the ability of designing custom charts. Visualisations created with Plotly.js can be embedded in React applications with a Plotly.js React [component](https://plotly.com/javascript/react/). It also supports features like, exporting to PNG and inspecting data over time by zooming and panning, which automatically resolved two of the user stories. 
 
 
 [Documentation](https://plotly.com/javascript/)
