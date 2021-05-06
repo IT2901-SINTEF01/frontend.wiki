@@ -10,4 +10,4 @@ We have also decided to use [Sider](https://sider.review/) for linting because i
 
 ### Jobs
 
-The project consists of two jobs, ```build-project``` and ```Test```. We also utilise caching to avoid installing the Node.js dependencies or Cypress on each job run if they have not been changed. 
+The project consists of two jobs, ```build-project``` and ```run-tests```. We also utilise caching to avoid installing the Node.js dependencies or Cypress on each job run if they have not been changed. 
